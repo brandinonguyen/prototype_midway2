@@ -1,0 +1,201 @@
+{
+  "student": {
+    "name": "Jordan Lee",
+    "firstName": "Jordan",
+    "initials": "JL",
+    "school": "Boston College",
+    "year": "Class of 2028",
+    "major": "Economics",
+    "term": "Fall 2026",
+    "email": "leejd@bc.edu"
+  },
+  "courses": [
+    {
+      "id": "econ-2201",
+      "code": "Economics 2201",
+      "name": "Microeconomic Theory",
+      "difficulty": 5,
+      "professor": "Prof. Daniel Ortiz",
+      "method": "Practice problems",
+      "color": "#8a100b",
+      "assessments": [
+        {
+          "id": "ps9",
+          "title": "Problem Set 9: Market Equilibrium",
+          "type": "Problem set",
+          "due": "2026-12-04",
+          "dueText": "Fri, Dec 4",
+          "problems": [
+            {
+              "id": "p1",
+              "title": "Equilibrium price",
+              "prompt": "Demand for coffee on campus is Qd = 120 − 4P and supply is Qs = 20 + 6P. What is the equilibrium price?",
+              "check": "exact",
+              "answers": ["10", "$10", "p = 10", "p=10", "p = $10", "p=$10"],
+              "hints": [
+                "What has to be true about quantity demanded and quantity supplied at equilibrium?",
+                "Set 120 − 4P equal to 20 + 6P. Move every P term to one side and every plain number to the other side.",
+                "You should end up with one number times P equal to another number. Divide to find P, then check it in both equations."
+              ],
+              "hintsUsed": 1,
+              "solved": false,
+              "chat": [
+                { "from": "ta", "text": "Hi Jordan! What have you tried so far on this one?" },
+                { "from": "student", "text": "I set the two equations equal but I'm not sure what to do next" },
+                {
+                  "from": "ta",
+                  "label": "Hint 1 of 3",
+                  "text": "Good start. What has to be true about quantity demanded and quantity supplied at equilibrium?"
+                }
+              ]
+            },
+            {
+              "id": "p2",
+              "title": "Equilibrium quantity",
+              "prompt": "Using the same market (Qd = 120 − 4P, Qs = 20 + 6P), what is the equilibrium quantity?",
+              "check": "exact",
+              "answers": ["80", "q = 80", "q=80"],
+              "hints": [
+                "You already found the equilibrium price. Which equation can you plug it into?",
+                "Plug P into the demand equation, then into the supply equation. Do both give the same Q?"
+              ],
+              "hintsUsed": 0,
+              "solved": false,
+              "chat": []
+            },
+            {
+              "id": "p3",
+              "title": "Price elasticity at equilibrium",
+              "prompt": "What is the price elasticity of demand at the equilibrium point? Give a number.",
+              "check": "exact",
+              "answers": ["-0.5", "0.5", "-.5", ".5", "-1/2", "1/2"],
+              "hints": [
+                "Point elasticity of demand is (ΔQ/ΔP) × (P/Q). What is ΔQ/ΔP for this demand curve?",
+                "For Qd = 120 − 4P, ΔQ/ΔP is the number in front of P. Now use the equilibrium P and Q you found.",
+                "Multiply that slope by P/Q. Is the absolute value above or below 1? That tells you whether demand is elastic or inelastic."
+              ],
+              "hintsUsed": 0,
+              "solved": false,
+              "chat": []
+            }
+          ]
+        },
+        {
+          "id": "final",
+          "title": "Final Exam",
+          "type": "Exam",
+          "due": "2026-12-14",
+          "dueText": "Mon, Dec 14",
+          "problems": []
+        }
+      ]
+    },
+    {
+      "id": "theo-1101",
+      "code": "Theology 1101",
+      "name": "The Religious Quest",
+      "difficulty": 3,
+      "professor": "Prof. Maria Santos",
+      "method": "Reading and outlining",
+      "color": "#1d4ed8",
+      "assessments": [
+        {
+          "id": "essay",
+          "title": "Final Essay: Augustine's Confessions",
+          "type": "Essay",
+          "due": "2026-12-09",
+          "dueText": "Wed, Dec 9",
+          "problems": [
+            {
+              "id": "o1",
+              "title": "Draft a thesis",
+              "prompt": "Essay prompt: How does Augustine describe the search for meaning in the Confessions? Write a one-sentence thesis that answers the prompt.",
+              "check": "open",
+              "answers": [],
+              "hints": [
+                "Start by rewriting the prompt as your own question. What exactly are you being asked to explain?",
+                "A thesis takes a position someone could disagree with. Which claim are you making about Augustine's search?",
+                "Add the two or three reasons you'll use to support your claim. Those become your body paragraphs."
+              ],
+              "hintsUsed": 0,
+              "solved": false,
+              "chat": []
+            },
+            {
+              "id": "o2",
+              "title": "Choose your evidence",
+              "prompt": "List the passages from the Confessions you plan to use and what each one shows.",
+              "check": "open",
+              "answers": [],
+              "hints": [
+                "Which books of the Confessions best show a turning point in Augustine's search?",
+                "For each passage, write one sentence on how it supports your thesis, not just what happens in it.",
+                "Is there a passage that seems to argue against your thesis? Addressing it makes your essay stronger."
+              ],
+              "hintsUsed": 0,
+              "solved": false,
+              "chat": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psyc-2202",
+      "code": "Psychology 2202",
+      "name": "Research Methods in Psychology",
+      "difficulty": 2,
+      "professor": "Prof. Kevin Walsh",
+      "method": "Flashcards and review",
+      "color": "#047857",
+      "assessments": [
+        {
+          "id": "quiz6",
+          "title": "Quiz 6: Experimental Design",
+          "type": "Quiz",
+          "due": "2026-12-07",
+          "dueText": "Mon, Dec 7",
+          "problems": [
+            {
+              "id": "q1",
+              "title": "Independent variable",
+              "prompt": "A researcher randomly assigns 60 students to sleep either 4 or 8 hours, then gives everyone the same word-list memory test. What is the independent variable?",
+              "check": "keyword",
+              "answers": ["sleep"],
+              "hints": [
+                "The independent variable is the one the researcher changes on purpose. What did the researcher assign?",
+                "Look at what is different between the two groups before the test."
+              ],
+              "hintsUsed": 0,
+              "solved": false,
+              "chat": []
+            },
+            {
+              "id": "q2",
+              "title": "Dependent variable",
+              "prompt": "In the same study, what is the dependent variable?",
+              "check": "keyword",
+              "answers": ["recall", "memory", "test score"],
+              "hints": [
+                "The dependent variable is what gets measured to see if the independent variable had an effect.",
+                "What does every participant do at the end of the study, and what number comes out of it?"
+              ],
+              "hintsUsed": 0,
+              "solved": false,
+              "chat": []
+            }
+          ]
+        },
+        {
+          "id": "final",
+          "title": "Final Exam",
+          "type": "Exam",
+          "due": "2026-12-16",
+          "dueText": "Wed, Dec 16",
+          "problems": []
+        }
+      ]
+    }
+  ],
+  "resources": ["Lecture slides", "Reading notes", "Practice questions", "Professor expectations"]
+}
